@@ -1,0 +1,2 @@
+# OzodScript
+GitHub Profile
